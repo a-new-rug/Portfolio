@@ -12,6 +12,12 @@
     flex-direction: row-reverse;
     gap: 16px;
 }
+li{
+    display: block;
+}
+li:hover{
+    background-color: red;
+}
 img{
     position: absolute;
     top: 20px;
@@ -86,4 +92,11 @@ img{
 .check{
     position: absolute;
     left: -500px;
+}
+html, body{
+    height: 100%;
+}
+.Hero{
+    height: 100%;
+    background-image: url(../images/Screenshot\ 2026-12-08\ 124112.png);
 }
