@@ -97,3 +97,10 @@ li:hover{
     position: absolute;
     left: -500px;
 }
+h1 img{
+    display: flex;
+    flex-direction: row;
+    gap: 16px;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+}
