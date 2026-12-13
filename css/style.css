@@ -1,6 +1,5 @@
 html{
     overflow: hidden;
-    background-color:aquamarine;
 }
 body{
     overflow: scroll;
@@ -27,7 +26,7 @@ li{
     display: block;
 }
 li:hover{
-    background-color: red;
+    background-color: blueviolet;
 }
 .nav-desktop img{
     position: absolute;
