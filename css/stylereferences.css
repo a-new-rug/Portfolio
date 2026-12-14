@@ -157,3 +157,9 @@ a:visited{
   /* 2. Colors: <thumb-color> <track-color> */
   scrollbar-color: #def4ec #050d0a;
 }
+a:hover{
+    color: #def4ec;
+}
+.active{
+    background-color: #3ad59c;
+}
