@@ -97,7 +97,7 @@ li:hover{
     position: absolute;
     left: -500px;
 }
-h1 img{
+.data div{
     display: flex;
     flex-direction: row;
     gap: 16px;

@@ -107,8 +107,18 @@ html, body{
     height: 100%;
 }
 .Hero{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
     height: 100%;
     background-image: url(../images/Hero_img.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    color: #fff;
+    text-align: center;
+    text-shadow: 0 5px 2px #000;
 }
 .about-me div{
     display: flex;
