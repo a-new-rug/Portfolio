@@ -148,13 +148,16 @@ p{
     font-size: 1rem;
 }
 h1{
-    font-size: 3.815rem;
+    font-size: 2.986rem;
+    font-size: clamp(2.986rem, 2.34959595959596rem + 1.6747474747474744vw, 3.815rem);
 }
 h2{
-    font-size: 3.052rem;
+    font-size: 2.488rem;
+    font-size: clamp(2.488rem, 2.055030303030303rem + 1.1393939393939396vw, 3.052rem);
 }
 h3{
-    font-size: 2.441rem;
+    font-size: 2.074rem;
+    font-size: clamp(2.074rem, 1.0245858585858583rem + 2.761616161616162vw, 3.441rem);
 }
 p, h2, li{
     padding: 1rem;
