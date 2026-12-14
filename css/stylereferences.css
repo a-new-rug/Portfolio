@@ -127,7 +127,7 @@ h3{
 p, h2, li, h3{
     padding: 1rem;
     border-radius: 20px;
-    background-color: #050d0a;
+    background-color: #273684;
 }
 p{
     color:#def4ec;
@@ -136,7 +136,7 @@ h2, h3{
     color:#93dabe;
 }
 html, nav, header{
-    background-color: #273684;
+    background-color: #050d0a;
 }
 ion-icon, h1 {
   color: #3ad59c;
@@ -145,9 +145,6 @@ li:hover{
     background-color: #3ad59c;
 }
 a{
-    color: #273684;
-}
-p a{
     color: #93dabe;
 }
 a:visited{
@@ -158,5 +155,5 @@ a:visited{
   scrollbar-width: thin;
   
   /* 2. Colors: <thumb-color> <track-color> */
-  scrollbar-color: #def4ec #273684;
+  scrollbar-color: #def4ec #050d0a;
 }

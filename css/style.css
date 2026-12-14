@@ -122,8 +122,12 @@ html, body{
     display: flex;
     flex-direction: row;
     gap: 16px;
-    flex-wrap: nowrap;
-    overflow-x: auto;
+    flex-wrap: wrap;
+}
+.about-me p{
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 h1{
   font-family: "Martel", serif;
@@ -155,7 +159,7 @@ h3{
 p, h2, li{
     padding: 1rem;
     border-radius: 20px;
-    background-color: #050d0a;
+    background-color: #273684;
 }
 p{
     color:#def4ec;
@@ -164,7 +168,7 @@ h2{
     color:#93dabe;
 }
 html, nav, header{
-    background-color: #273684;
+    background-color: #050d0a;
 }
 ion-icon {
   color: #3ad59c;
@@ -173,7 +177,7 @@ li:hover{
     background-color: #3ad59c;
 }
 a{
-    color: #273684;
+    color: #93dabe;
 }
 a:visited{
     color: #def4ec;
@@ -183,6 +187,6 @@ a:visited{
   scrollbar-width: thin;
   
   /* 2. Colors: <thumb-color> <track-color> */
-  scrollbar-color: #def4ec #273684;
+  scrollbar-color: #def4ec #050d0a;
 }
 
