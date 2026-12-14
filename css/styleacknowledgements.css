@@ -138,3 +138,37 @@ h2{
 h3{
     font-size: 2.441rem;
 }
+p, h2, li, h3{
+    padding: 1rem;
+    border-radius: 20px;
+    background-color: #050d0a;
+}
+p{
+    color:#def4ec;
+}
+h2, h3{
+    color:#93dabe;
+}
+html, nav, header{
+    background-color: #273684;
+}
+ion-icon, h1 {
+  color: #3ad59c;
+}
+li:hover{
+    background-color: #3ad59c;
+}
+a{
+    color: #273684;
+}
+a:visited{
+    color: #def4ec;
+}
+* {
+  /* 1. Thickness: auto | thin | none */
+  scrollbar-width: thin;
+  
+  /* 2. Colors: <thumb-color> <track-color> */
+  scrollbar-color: #def4ec #273684;
+}
+
