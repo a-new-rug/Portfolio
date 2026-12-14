@@ -97,3 +97,17 @@ li:hover{
     position: absolute;
     left: -500px;
 }
+.CRLS, .CNS{
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+.staff, .people{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    gap: 8px;
+}
