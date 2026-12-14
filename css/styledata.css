@@ -104,3 +104,18 @@ li:hover{
     flex-wrap: nowrap;
     overflow-x: auto;
 }
+h1{
+  font-family: "Martel", serif;
+  font-weight: 700;
+  font-style: normal;
+}
+h2, nav{
+  font-family: "Martel", serif;
+  font-weight: 600;
+  font-style: normal;
+}
+p, h3 {
+  font-family: "Martel", serif;
+  font-weight: 500;
+  font-style: normal;
+}
