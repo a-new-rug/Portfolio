@@ -132,7 +132,7 @@ h2{
 }
 h3{
     font-size: 2.074rem;
-    font-size: clamp(2.074rem, 1.0245858585858583rem + 2.761616161616162vw, 3.441rem);
+    font-size: clamp(2.074rem, 1.7922626262626262rem + 0.7414141414141415vw, 2.441rem);
 }
 p, h2, li, h3{
     padding: 1rem;
