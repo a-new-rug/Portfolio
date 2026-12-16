@@ -198,3 +198,9 @@ a:hover{
 .active{
     background-color: #3ad59c;
 }
+@media (max-width: 666.656px){
+    .about-me img{
+        width: 100%;
+        height: auto;
+    }
+}
